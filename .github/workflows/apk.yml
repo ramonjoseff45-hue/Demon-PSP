@@ -11,7 +11,7 @@ jobs:
         with: { gradle-version: "8.10.2" }
       - name: Preparar projeto e PPSSPP
         run: |
-          unzip -o DemonPSP-v5.zip
+          unzip -o DemonPSP-v6.zip
           mkdir -p app/src/main/jniLibs/arm64-v8a app/src/main/assets
           curl -fL -o core.zip https://buildbot.libretro.com/nightly/android/latest/arm64-v8a/ppsspp_libretro_android.so.zip
           unzip -o core.zip
